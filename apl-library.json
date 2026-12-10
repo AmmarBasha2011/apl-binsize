@@ -3,7 +3,7 @@
  "package": "binsize",
  "version": "1.0.0",
  "title": "مكتبة binsize للغة APL",
- "description": "مكتبة binsize للغة APL. كلمات عربية للغة APL تلف حزمة binsize.",
+ "description": "تحليل حجم الملفات التنفيذية بأسماء عربية: إحصاءات المقاطع وعرضها.",
  "entry": "binsize_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
